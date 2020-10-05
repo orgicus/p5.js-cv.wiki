@@ -135,42 +135,42 @@ Regarding the `thin` method for skeletonization I recommend checking out [LingDo
 
 As for the ofxCv examples:
 
-| Kyle McDonalds ofxCv examples (34),status                                                                                            |
+| Kyle McDonalds ofxCv examples (34) | status                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------------------------|
-| example-ar,"not ported: OpenCV.js is currently missing calibration, p5.js doesn't have a p5.Matrix class (needs lib)"                |
-| example-background,ported                                                                                                            |
-| example-bayer,ported                                                                                                                 |
-| example-blur,ported                                                                                                                  |
-| example-calibration-lcp,"not ported: OpenCV.js is currently missing, p5.js doesn't have a p5.Matrix class (needs lib)"               |
-| example-calibration,"not ported: OpenCV.js is currently missing, p5.js doesn't have a p5.Matrix class (needs lib)"                   |
-| example-coherent-lines,not ported: required porting the Coherent Line Drawing (CLD) lib                                              |
-| example-contours-advanced,in progress                                                                                                |
-| example-contours-basic,ported                                                                                                        |
-| example-contours-color,ported                                                                                                        |
-| example-contours-following,in progress                                                                                               |
-| example-contours-quad,ported                                                                                                         |
-| example-contours-tracking,in progress                                                                                                |
-| example-difference-columns,in progress                                                                                               |
-| example-difference,in progress                                                                                                       |
-| example-edge,in progress                                                                                                             |
-| example-empty,to be ported                                                                                                           |
-| example-estimate-affine,"not ported: OpenCV.js may need a few functions, p5.js doesn't have matrix / quaternion support (needs lib)" |
-| example-face-follow,in progress                                                                                                      |
-| example-face-zoom,in progress                                                                                                        |
-| example-face,in progress                                                                                                             |
-| example-flow-distort,to be ported                                                                                                    |
-| example-flow-distort-shader,to be ported                                                                                             |
-| example-flow-keypoints,in progress                                                                                                   |
-| example-flow,"mostly ported (Farneback OpticalFlow is ported, but slow)"                                                             |
-| example-gamma,to be ported                                                                                                           |
-| example-gesture,to be ported                                                                                                         |
-| example-highpass,in progress                                                                                                         |
-| example-homography,not ported                                                                                                        |
-| example-kalman-euler,"not ported: OpenCV.js is currently missing KalmanFilter, p5.js doesn't have quaternion support (needs lib)"    |
-| example-kalman,not ported: OpenCV.js is currently missing KalmanFilter                                                               |
-| example-smile,in progress                                                                                                            |
-| example-threshold,ported                                                                                                             |
-| example-undistortion,not ported: OpenCV.js is currently missing calibration                                                          |
+| example-ar | "not ported: OpenCV.js is currently missing calibration, p5.js doesn't have a p5.Matrix class (needs lib)"                |
+| example-background | ported                                                                                                            |
+| example-bayer | ported                                                                                                                 |
+| example-blur | ported                                                                                                                  |
+| example-calibration-lcp | "not ported: OpenCV.js is currently missing, p5.js doesn't have a p5.Matrix class (needs lib)"               |
+| example-calibration | "not ported: OpenCV.js is currently missing, p5.js doesn't have a p5.Matrix class (needs lib)"                   |
+| example-coherent-lines | not ported: required porting the Coherent Line Drawing (CLD) lib                                              |
+| example-contours-advanced | in progress                                                                                                |
+| example-contours-basic | ported                                                                                                        |
+| example-contours-color | ported                                                                                                        |
+| example-contours-following | in progress                                                                                               |
+| example-contours-quad | ported                                                                                                         |
+| example-contours-tracking | in progress                                                                                                |
+| example-difference-columns | in progress                                                                                               |
+| example-difference | in progress                                                                                                       |
+| example-edge | in progress                                                                                                             |
+| example-empty | to be ported                                                                                                           |
+| example-estimate-affine | "not ported: OpenCV.js may need a few functions, p5.js doesn't have matrix / quaternion support (needs lib)" |
+| example-face-follow | in progress                                                                                                      |
+| example-face-zoom | in progress                                                                                                        |
+| example-face | in progress                                                                                                             |
+| example-flow-distort | to be ported                                                                                                    |
+| example-flow-distort-shader | to be ported                                                                                             |
+| example-flow-keypoints | in progress                                                                                                   |
+| example-flow | "mostly ported (Farneback OpticalFlow is ported, but slow)"                                                             |
+| example-gamma | to be ported                                                                                                           |
+| example-gesture | to be ported                                                                                                         |
+| example-highpass | in progress                                                                                                         |
+| example-homography | not ported                                                                                                        |
+| example-kalman-euler | "not ported: OpenCV.js is currently missing KalmanFilter, p5.js doesn't have quaternion support (needs lib)"    |
+| example-kalman | not ported: OpenCV.js is currently missing KalmanFilter                                                               |
+| example-smile | in progress                                                                                                            |
+| example-threshold | ported                                                                                                             |
+| example-undistortion | not ported: OpenCV.js is currently missing calibration                                                          |
 
 The github repo is blatantly lifted from [p5.js-sound](https://github.com/processing/p5.js-sound).
 The [p5.js-sound Contribute wiki](https://github.com/processing/p5.js-sound/wiki/Contribute) in terms of setup applies here.
